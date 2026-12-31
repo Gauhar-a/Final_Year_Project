@@ -1,0 +1,333 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faculty Management | Smart Campus</title>
+
+    <link rel="stylesheet" href="CSS/faculty.css">
+    <link rel="stylesheet" href="CSS/modules.css">
+</head>
+
+<body>
+
+    <div class="dashboard-container">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <!-- BRAND -->
+            <div class="sidebar-brand">
+                <h2>SMART CAMPUS</h2>
+                <p>Administration Panel</p>
+            </div>
+
+            <!-- NAVIGATION -->
+            <nav class="sidebar-nav">
+
+                <a href="admin.html" class="nav-link">
+                    Dashboard
+                </a>
+
+                <a href="faculty.html" class="nav-link active">
+                    Faculty Management
+                </a>
+
+                <a href="student.html" class="nav-link">
+                    Student Management
+                </a>
+
+                <a href="department.html" class="nav-link">
+                    Department Management
+                </a>
+
+                <a href="course.html" class="nav-link">
+                    Course &amp; Subject
+                </a>
+
+                <a href="attendance.html" class="nav-link">
+                    Attendance
+                </a>
+
+                <a href="timetable.html" class="nav-link">
+                    Timetable
+                </a>
+
+                <a href="notices.html" class="nav-link">
+                    Notices
+                </a>
+
+                <a href="reports.html" class="nav-link">
+                    Reports &amp; Analytics
+                </a>
+
+                <a href="profile.html" class="nav-link">
+                    Profile
+                </a>
+
+                
+
+            </nav>
+
+            <!-- LOGOUT -->
+            <div class="sidebar-logout">
+                <a href="settings.html" class="nav-link">Settings</a>
+                <a href="index.html" class="nav-link">Logout</a>
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+
+            <!-- TOPBAR -->
+            <header class="topbar">
+
+                <h2>Admin Dashboard</h2>
+
+                <input
+                    type="text"
+                    placeholder="Search students, faculty, courses..."
+                    class="topbar-search"
+                >
+
+                <span class="admin-label">Administrator</span>
+
+            </header>
+
+
+            <!-- PAGE CONTENT -->
+            <section class="page-content">
+
+                <!-- PAGE HEADING -->
+                <div class="page-heading">
+
+                    <div>
+                        <h1>Faculty Management</h1>
+                        <p>Manage faculty members and their information.</p>
+                    </div>
+
+                    <button class="add-faculty-btn">
+                        + Add Faculty
+                    </button>
+
+                </div>
+
+
+                <!-- SUMMARY CARDS -->
+                <div class="faculty-summary">
+
+                    <div class="summary-card">
+                        <h3>Total Faculty</h3>
+                        <p>48</p>
+                    </div>
+
+                    <div class="summary-card">
+                        <h3>Departments</h3>
+                        <p>8</p>
+                    </div>
+
+                    <div class="summary-card">
+                        <h3>Assigned Courses</h3>
+                        <p>36</p>
+                    </div>
+
+                </div>
+
+
+                <!-- SEARCH AND FILTER -->
+                <div class="faculty-controls">
+
+                    <input
+                        type="text"
+                        id="facultySearch"
+                        placeholder="Search by name or Faculty ID..."
+                    >
+
+                    <select id="departmentFilter">
+                        <option value="">All Departments</option>
+                        <option value="Botany">Botany</option>
+                        <option value="Zoology">Zoology</option>
+                        <option value="Chemistry">Chemistry</option>
+                        <option value="Computer Science">Computer Science</option>
+                        <option value="Physics">Physics</option>
+                        <option value="Mathematics">Mathematics</option>
+                        <option value="Biotechnology">Biotechnology</option>
+                    </select>
+
+                    <button class="reset-btn" type="button">
+                        Reset
+                    </button>
+
+                </div>
+
+
+                <!-- FACULTY TABLE -->
+                <div class="faculty-table-container">
+
+                    <div class="table-scroll">
+
+                        <table class="faculty-table">
+
+                            <thead>
+                                <tr>
+                                    <th>#</th>
+                                    <th>Faculty ID</th>
+                                    <th>Name</th>
+                                    <th>Department</th>
+                                    <th>Designation</th>
+                                    <th>Email</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+
+                            <tbody>
+
+                                <tr>
+                                    <td>1</td>
+                                    <td>FAC001</td>
+                                    <td>Dr. Amit Sharma</td>
+                                    <td>Botany</td>
+                                    <td>Professor</td>
+                                    <td>amit.sharma@campus.edu</td>
+                                    <td>
+                                        <button class="edit-btn">Edit</button>
+                                        <button class="delete-btn">Delete</button>
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td>2</td>
+                                    <td>FAC002</td>
+                                    <td>Dr. Priya Sen</td>
+                                    <td>Zoology</td>
+                                    <td>Associate Professor</td>
+                                    <td>priya.sen@campus.edu</td>
+                                    <td>
+                                        <button class="edit-btn">Edit</button>
+                                        <button class="delete-btn">Delete</button>
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td>3</td>
+                                    <td>FAC003</td>
+                                    <td>Dr. Rahul Das</td>
+                                    <td>Chemistry</td>
+                                    <td>Assistant Professor</td>
+                                    <td>rahul.das@campus.edu</td>
+                                    <td>
+                                        <button class="edit-btn">Edit</button>
+                                        <button class="delete-btn">Delete</button>
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td>4</td>
+                                    <td>FAC004</td>
+                                    <td>Dr. Sneha Roy</td>
+                                    <td>Physics</td>
+                                    <td>Professor</td>
+                                    <td>sneha.roy@campus.edu</td>
+                                    <td>
+                                        <button class="edit-btn">Edit</button>
+                                        <button class="delete-btn">Delete</button>
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td>5</td>
+                                    <td>FAC005</td>
+                                    <td>Mr. Arindam Ghosh</td>
+                                    <td>Mathematics</td>
+                                    <td>Assistant Professor</td>
+                                    <td>arindam.ghosh@campus.edu</td>
+                                    <td>
+                                        <button class="edit-btn">Edit</button>
+                                        <button class="delete-btn">Delete</button>
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td>6</td>
+                                    <td>FAC006</td>
+                                    <td>Dr. Neha Kapoor</td>
+                                    <td>Computer Science</td>
+                                    <td>Associate Professor</td>
+                                    <td>neha.kapoor@campus.edu</td>
+                                    <td>
+                                        <button class="edit-btn">Edit</button>
+                                        <button class="delete-btn">Delete</button>
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td>7</td>
+                                    <td>FAC007</td>
+                                    <td>Dr. Suman Dey</td>
+                                    <td>Biotechnology</td>
+                                    <td>Professor</td>
+                                    <td>suman.dey@campus.edu</td>
+                                    <td>
+                                        <button class="edit-btn">Edit</button>
+                                        <button class="delete-btn">Delete</button>
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td>8</td>
+                                    <td>FAC008</td>
+                                    <td>Ms. Riya Mukherjee</td>
+                                    <td>Botany</td>
+                                    <td>Assistant Professor</td>
+                                    <td>riya.mukherjee@campus.edu</td>
+                                    <td>
+                                        <button class="edit-btn">Edit</button>
+                                        <button class="delete-btn">Delete</button>
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td>9</td>
+                                    <td>FAC009</td>
+                                    <td>Dr. Kunal Bose</td>
+                                    <td>Zoology</td>
+                                    <td>Professor</td>
+                                    <td>kunal.bose@campus.edu</td>
+                                    <td>
+                                        <button class="edit-btn">Edit</button>
+                                        <button class="delete-btn">Delete</button>
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td>10</td>
+                                    <td>FAC010</td>
+                                    <td>Mr. Sayan Paul</td>
+                                    <td>Chemistry</td>
+                                    <td>Assistant Professor</td>
+                                    <td>sayan.paul@campus.edu</td>
+                                    <td>
+                                        <button class="edit-btn">Edit</button>
+                                        <button class="delete-btn">Delete</button>
+                                    </td>
+                                </tr>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+<script src="JS/app.js"></script></body>
+</html>

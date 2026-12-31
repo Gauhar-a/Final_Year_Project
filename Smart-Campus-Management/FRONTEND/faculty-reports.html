@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Report Upload | Smart Campus Faculty</title>
+    <link rel="stylesheet" href="CSS/faculty.css">
+    <link rel="stylesheet" href="CSS/faculty-reports.css">
+</head>
+
+<body>
+    <div class="dashboard-container faculty-shell">
+        <aside class="sidebar">
+            <div class="sidebar-brand">
+                <h2>SMART CAMPUS</h2>
+                <p>Faculty Portal</p>
+            </div>
+            <nav class="sidebar-nav"><a href="faculty-home.html" class="nav-link">Faculty Home</a><a
+                    href="faculty-attendance.html" class="nav-link">Attendance Upload</a><a href="faculty-reports.html"
+                    class="nav-link active">Report Upload</a><a href="faculty-timetable.html"
+                    class="nav-link">Timetable</a><a href="faculty-notices.html" class="nav-link">Notices</a></nav>
+            <div class="sidebar-logout"><a href="faculty-settings.html" class="nav-link">Settings</a><a
+                    href="index.html" class="nav-link">Logout</a></div>
+        </aside>
+        <main class="main-content">
+            <header class="topbar">
+                <h2>Report Upload</h2><span class="admin-label">Faculty Portal</span>
+            </header>
+            <section class="module-content">
+                <div class="module-heading">
+                    <div>
+                        <h1>Student Report Upload</h1>
+                        <p>Enter subject-wise assessment details and marks for students.</p>
+                    </div>
+                </div>
+                <div class="readonly-note">Enter the correct student, subject, academic year, assessment date and marks.
+                    This static frontend does not save or transmit the report.</div>
+                <div class="panel">
+                    <h2>Report Information</h2>
+                    <div class="form-grid">
+                        <div class="field"><label>Department</label><select>
+                                <option>Select department</option>
+                                <option>Botany</option>
+                                <option>Zoology</option>
+                                <option>Chemistry</option>
+                            </select></div>
+                        <div class="field"><label>Class / Semester</label><input placeholder="e.g. Semester 3"></div>
+                        <div class="field"><label>Subject</label><input placeholder="Enter subject name"></div>
+                        <div class="field"><label>Assessment Type</label><select>
+                                <option>Internal Assessment</option>
+                                <option>Practical</option>
+                                <option>Class Test</option>
+                                <option>Project</option>
+                                <option>Other</option>
+                            </select></div>
+                        <div class="field"><label>Academic Year</label><select>
+                                <option>2026–27</option>
+                                <option>2025–26</option>
+                            </select></div>
+                        <div class="field"><label>Assessment Date</label><input type="date"></div>
+                        <div class="field"><label>Maximum Marks</label><input type="number" placeholder="e.g. 50"></div>
+                    </div>
+                </div>
+                <div class="panel">
+                    <h2>Student Marks</h2>
+                    <p class="muted">The student list is loaded for the selected assigned class and can contain any
+                        number of students. Scroll within the list to enter marks for everyone; newly enrolled students
+                        will appear after database integration.</p>
+                    <div class="table-wrap student-list-scroll">
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th>Student ID</th>
+                                    <th>Student Name</th>
+                                    <th>Marks Obtained</th>
+                                    <th>Remarks</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>STU001</td>
+                                    <td>Student 1</td>
+                                    <td><input class="filter-input" type="number" min="0" placeholder="Marks"></td>
+                                    <td><input class="filter-input" placeholder="Optional"></td>
+                                </tr>
+                                <tr>
+                                    <td>STU002</td>
+                                    <td>Student 2</td>
+                                    <td><input class="filter-input" type="number" min="0" placeholder="Marks"></td>
+                                    <td><input class="filter-input" placeholder="Optional"></td>
+                                </tr>
+                                <tr>
+                                    <td>STU003</td>
+                                    <td>Student 3</td>
+                                    <td><input class="filter-input" type="number" min="0" placeholder="Marks"></td>
+                                    <td><input class="filter-input" placeholder="Optional"></td>
+                                </tr>
+                                <tr>
+                                    <td>STU004</td>
+                                    <td>Student 4</td>
+                                    <td><input class="filter-input" type="number" min="0" placeholder="Marks"></td>
+                                    <td><input class="filter-input" placeholder="Optional"></td>
+                                </tr>
+                                <tr>
+                                    <td>STU005</td>
+                                    <td>Student 5</td>
+                                    <td><input class="filter-input" type="number" min="0" placeholder="Marks"></td>
+                                    <td><input class="filter-input" placeholder="Optional"></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p style="margin-top:18px"><button class="primary-btn" type="button">Submit Marks (Preview)</button>
+                    </p>
+                </div>
+                <div class="panel">
+                    <h2>Upload Supporting Report</h2>
+                    <div class="field"><label>Choose report file</label><input type="file"
+                            accept=".pdf,.doc,.docx,.xls,.xlsx"></div><button class="secondary-btn" type="button">Attach
+                        File (Preview)</button>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="JS/app.js"></script>
+</body>
+
+</html>

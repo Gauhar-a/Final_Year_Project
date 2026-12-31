@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Smart Campus | Login</title>
+
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body>
+
+    <!-- Main Login Container -->
+    <div class="login-container">
+
+        <!-- Branding Section -->
+        <div class="brand-section">
+            <h1>SMART CAMPUS</h1>
+            <p>Campus Management System</p>
+        </div>
+
+        <!-- Login Section -->
+        <div class="login-section">
+
+            <h2>Welcome</h2>
+            <p class="subtitle">Sign in to access your account</p>
+
+            <!-- Role Selection -->
+            <div class="role-selection">
+
+                <button type="button" class="role-btn active">
+                    Admin
+                </button>
+
+                <button type="button" class="role-btn">
+                    Faculty
+                </button>
+
+            </div>
+
+            <!-- Login Form -->
+            <form id="login-form">
+
+                <div class="form-group">
+                    <label for="user-id">Email or Staff ID</label>
+
+                    <input type="text" id="user-id" placeholder="Enter your email or ID" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+
+                    <div class="password-wrapper">
+
+                        <input type="password" id="password" placeholder="Enter your password" required>
+
+                        <button type="button" id="toggle-password">
+                            Show
+                        </button>
+
+                    </div>
+                </div>
+
+                <div class="form-options">
+
+                    <label class="remember-me">
+                        <input type="checkbox">
+                        Remember me
+                    </label>
+
+                    <a href="#">Forgot password?</a>
+
+                </div>
+
+                <button type="submit" class="login-btn">
+                    Sign In
+                </button>
+                <p id="login-message"></p>
+            </form>
+
+            <p class="login-footer">
+                Authorized personnel only.
+            </p>
+
+        </div>
+
+    </div>
+
+    <script src="JS/script.js"></script>
+
+</body>
+
+</html>

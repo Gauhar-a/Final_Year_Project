@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notices | Smart Campus</title>
+    <link rel="stylesheet" href="CSS/admin-dashboard.css">
+    <link rel="stylesheet" href="CSS/notices.css">
+</head>
+
+<body>
+    <div class="dashboard-container">
+        <aside class="sidebar">
+            <div class="sidebar-brand">
+                <h2>SMART CAMPUS</h2>
+                <p>Administration Panel</p>
+            </div>
+            <nav class="sidebar-nav"><a href="admin.html" class="nav-link">Dashboard</a><a href="faculty.html"
+                    class="nav-link">Faculty Management</a><a href="student.html" class="nav-link">Student
+                    Management</a><a href="department.html" class="nav-link">Department Management</a><a
+                    href="course.html" class="nav-link">Course & Subject</a><a href="attendance.html"
+                    class="nav-link">Attendance</a><a href="timetable.html" class="nav-link">Timetable</a><a
+                    href="notices.html" class="nav-link active">Notices</a><a href="reports.html"
+                    class="nav-link">Reports & Analytics</a><a href="profile.html" class="nav-link">Profile</a></nav>
+            <div class="sidebar-footer"><a href="settings.html" class="nav-link">Settings</a><a href="index.html"
+                    class="nav-link">Logout</a></div>
+        </aside>
+        <main class="main-content">
+            <header class="topbar">
+                <h2>Notices</h2>
+                <div class="search-box"><input type="text" placeholder="Search students, faculty, courses..."></div>
+                <div class="admin-info">Administrator</div>
+            </header>
+            <section class="module-content">
+                <div class="module-heading">
+                    <div>
+                        <h1>Notice Board</h1>
+                        <p>Create and publish announcements for students and faculty.</p>
+                    </div>
+                </div>
+                <div class="panel">
+                    <h2>Publish a Notice</h2>
+                    <div class="form-grid">
+                        <div class="field"><label>Notice Title</label><input placeholder="Enter notice title"></div>
+                        <div class="field"><label>Audience</label><select>
+                                <option>Everyone</option>
+                                <option>Faculty</option>
+                                <option>Students</option>
+                                <option>Specific Department</option>
+                            </select></div>
+                        <div class="field"><label>Department (if applicable)</label><select>
+                                <option>All Departments</option>
+                                <option>Botany</option>
+                                <option>Zoology</option>
+                                <option>Chemistry</option>
+                            </select></div>
+                        <div class="field"><label>Publish Date</label><input type="date"></div>
+                        <div class="field full"><label>Notice Details</label><textarea
+                                placeholder="Write the notice here"></textarea></div>
+                        <div class="field full"><label>Attachment (optional)</label><input type="file"></div>
+                    </div><button class="primary-btn" type="button">Publish Notice (Preview)</button>
+                </div>
+                <div class="panel">
+                    <h2>Published Notices</h2>
+                    <article class="notice-item">
+                        <h3>Semester Examination Form Fill-up</h3>
+                        <p>Students are requested to complete the examination form submission within the announced
+                            schedule.</p>
+                        <p class="muted">Audience: Everyone · 26 December 2026</p>
+                    </article>
+                    <article class="notice-item">
+                        <h3>Faculty Meeting</h3>
+                        <p>All faculty members are requested to attend the departmental coordination meeting.</p>
+                        <p class="muted">Audience: Faculty · 24 December 2026</p>
+                    </article>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="JS/app.js"></script>
+</body>
+
+</html>

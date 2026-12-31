@@ -1,0 +1,287 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6fa;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+
+
+   
+}
+ .login-container {
+    width: 900px;
+    max-width: 90%;
+    background-color: white;
+    border-radius: 12px;
+    display: flex;
+    overflow: hidden;
+ }
+
+    /* Branding Section */
+
+.brand-section {
+    flex: 1;
+    background-color: #1e3a8a;
+    color: white;
+    padding: 50px 35px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.login-section {
+    flex: 1;
+    padding: 50px 40px;
+    background-color: #ffffff;
+}
+
+/* Login Heading */
+
+.login-section h2 {
+    font-size: 28px;
+    color: #1e293b;
+    margin-bottom: 10px;
+}
+
+/* Login Subtitle */
+
+.subtitle {
+    font-size: 14px;
+    color: #64748b;
+    margin-bottom: 30px;
+}
+
+
+
+/* Role Selection Container */
+
+.role-selection {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+
+
+/* Role Buttons */
+
+.role-btn {
+    flex: 1;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    background-color: #f8fafc;
+    color: #475569;
+    border-radius: 6px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+
+
+/* Active Role Button */
+
+.role-btn.active {
+    background-color: #1e3a8a;
+    color: white;
+    border-color: #1e3a8a;
+}
+
+
+
+/* Form Group */
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+
+
+/* Input Labels */
+
+.form-group label {
+    display: block;
+    font-size: 14px;
+    color: #334155;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+
+.form-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 14px;
+    outline: none;
+}
+
+
+
+/* Input Focus Effect */
+
+.form-group input:focus {
+    border-color: #1e3a8a;
+    box-shadow: 0 0 0 3px rgba(30, 58, 138, 0.12);
+}
+
+
+/* Form Options */
+
+.form-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+
+
+/* Remember Me */
+
+.remember-me {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 13px;
+    color: #475569;
+}
+
+
+
+/* Forgot Password Link */
+
+.form-options a {
+    font-size: 13px;
+    color: #1e3a8a;
+    text-decoration: none;
+}
+
+.form-options a:hover {
+    text-decoration: underline;
+}
+
+
+
+/* Login Button */
+
+.login-btn {
+    width: 100%;
+    padding: 13px;
+    background-color: #1e3a8a;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+
+/* Login Button Hover */
+
+.login-btn:hover {
+    background-color: #172554;
+}
+
+
+
+/* Login Footer */
+
+.login-footer {
+    text-align: center;
+    font-size: 12px;
+    color: #94a3b8;
+    margin-top: 20px;
+}
+
+
+/* Responsive Design */
+
+@media (max-width: 700px) {
+
+    .login-container {
+        flex-direction: column;
+    }
+
+    .brand-section {
+        padding: 30px 20px;
+    }
+
+    .login-section {
+        padding: 35px 25px;
+    }
+
+}
+
+/* Error Message */
+.message-error {
+    color: #dc2626;
+    background-color: #fef2f2;
+    padding: 10px;
+    border-radius: 6px;
+}
+
+/* Success Message */
+.message-success {
+    color: #15803d;
+    background-color: #f0fdf4;
+    padding: 10px;
+    border-radius: 6px;
+}
+
+/* Password Wrapper */
+.password-wrapper {
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+
+/* Password Input */
+.password-wrapper input {
+    flex: 1;
+    width: auto;
+    border-radius: 6px 0 0 6px;
+}
+
+/* Show/Hide Button */
+#toggle-password {
+    padding: 12px 15px;
+    border: 1px solid #cbd5e1;
+    border-left: none;
+    background-color: #f8fafc;
+    color: #1e3a8a;
+    border-radius: 0 6px 6px 0;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+/* Button Hover */
+#toggle-password:hover {
+    background-color: #e2e8f0;
+}
+
+/* Role Button Hover */
+.role-btn:hover {
+    border-color: #1e3a8a;
+}
+
+/* Keyboard Focus */
+button:focus-visible,
+input:focus-visible,
+a:focus-visible {
+    outline: 3px solid rgba(30, 58, 138, 0.3);
+    outline-offset: 2px;
+}

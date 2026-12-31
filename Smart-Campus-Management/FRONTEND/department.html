@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Department Management | Smart Campus</title>
+    <link rel="stylesheet" href="CSS/admin-dashboard.css">
+    <link rel="stylesheet" href="CSS/department.css">
+</head>
+
+<body>
+    <div class="dashboard-container">
+        <aside class="sidebar">
+            <div class="sidebar-brand">
+                <h2>SMART CAMPUS</h2>
+                <p>Administration Panel</p>
+            </div>
+            <nav class="sidebar-nav"><a href="admin.html" class="nav-link">Dashboard</a><a href="faculty.html"
+                    class="nav-link">Faculty Management</a><a href="student.html" class="nav-link">Student
+                    Management</a><a href="department.html" class="nav-link active">Department Management</a><a
+                    href="course.html" class="nav-link">Course & Subject</a><a href="attendance.html"
+                    class="nav-link">Attendance</a><a href="timetable.html" class="nav-link">Timetable</a><a
+                    href="notices.html" class="nav-link">Notices</a><a href="reports.html" class="nav-link">Reports &
+                    Analytics</a><a href="profile.html" class="nav-link">Profile</a></nav>
+            <div class="sidebar-footer"><a href="settings.html" class="nav-link">Settings</a><a href="index.html"
+                    class="nav-link">Logout</a></div>
+        </aside>
+        <main class="main-content">
+            <header class="topbar">
+                <h2>Department Management</h2>
+                <div class="search-box"><input type="text" placeholder="Search students, faculty, courses..."></div>
+                <div class="admin-info">Administrator</div>
+            </header>
+            <section class="module-content">
+                <div class="module-heading">
+                    <div>
+                        <h1>Department Management</h1>
+                        <p>Create and maintain departments, then assign faculty members and students.</p>
+                    </div>
+                </div>
+                <div class="panel">
+                    <h2>Add / Edit Department</h2>
+                    <p class="muted">Use this same form for both actions. Select an existing department to load its
+                        details for editing.</p>
+                    <div class="form-grid">
+                        <div class="field"><label>Department Name</label><input placeholder="Enter department name">
+                        </div>
+                        <div class="field"><label>Department Code</label><input placeholder="e.g. BOT"></div>
+                        <div class="field"><label>Head of Department</label><select>
+                                <option>Select faculty member</option>
+                                <option>Dr. Amit Sharma</option>
+                                <option>Dr. Priya Sen</option>
+                            </select></div>
+                        <div class="field"><label>Department Office / Contact</label><input
+                                placeholder="Office or contact details"></div>
+                    </div><button class="primary-btn" type="button">Save Department (Preview)</button>
+                </div>
+                <div class="module-grid">
+                    <div class="panel">
+                        <h2>Assign Faculty</h2>
+                        <div class="field"><label>Select Department</label><select>
+                                <option>Botany</option>
+                                <option>Zoology</option>
+                                <option>Chemistry</option>
+                            </select></div>
+                        <div class="field"><label>Select Faculty</label><select>
+                                <option>Dr. Amit Sharma</option>
+                                <option>Dr. Priya Sen</option>
+                            </select></div><button class="secondary-btn" type="button">Assign Faculty</button>
+                    </div>
+                    <div class="panel">
+                        <h2>Assign Students</h2>
+                        <div class="field"><label>Select Department</label><select>
+                                <option>Botany</option>
+                                <option>Zoology</option>
+                                <option>Chemistry</option>
+                            </select></div>
+                        <div class="field"><label>Student ID / Name</label><input
+                                placeholder="Enter student ID or name"></div><button class="secondary-btn"
+                            type="button">Assign Student</button>
+                    </div>
+                </div>
+                <div class="panel">
+                    <h2>Existing Departments & Members</h2>
+                    <p class="muted">Department records include the HOD, assigned faculty members and enrolled students.
+                    </p>
+                    <div class="table-wrap">
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th>Code</th>
+                                    <th>Department</th>
+                                    <th>Head</th>
+                                    <th>Faculty Members</th>
+                                    <th>Students</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>BOT</td>
+                                    <td>Botany</td>
+                                    <td>Dr. Amit Sharma</td>
+                                    <td>Dr. Amit Sharma, Ms. Riya Mukherjee, 4 others</td>
+                                    <td>142</td>
+                                    <td><a class="secondary-btn" href="#">Edit</a> <button class="danger-btn"
+                                            type="button">Delete</button></td>
+                                </tr>
+                                <tr>
+                                    <td>ZOO</td>
+                                    <td>Zoology</td>
+                                    <td>Dr. Priya Sen</td>
+                                    <td>Dr. Priya Sen, Dr. Kunal Bose, 5 others</td>
+                                    <td>156</td>
+                                    <td><a class="secondary-btn" href="#">Edit</a> <button class="danger-btn"
+                                            type="button">Delete</button></td>
+                                </tr>
+                                <tr>
+                                    <td>CHE</td>
+                                    <td>Chemistry</td>
+                                    <td>Dr. Rahul Das</td>
+                                    <td>Dr. Rahul Das, Mr. Sayan Paul, 6 others</td>
+                                    <td>180</td>
+                                    <td><a class="secondary-btn" href="#">Edit</a> <button class="danger-btn"
+                                            type="button">Delete</button></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p class="muted" style="margin-top:12px">Department actions are interface previews. Saving, editing,
+                        deleting and assignments require backend functionality.</p>
+                </div>
+                <div class="panel">
+                    <h2>Department Member Details</h2>
+                    <h3>Botany — HOD: Dr. Amit Sharma</h3>
+                    <p><strong>Faculty:</strong> Dr. Amit Sharma, Ms. Riya Mukherjee, and other assigned faculty.</p>
+                    <p><strong>Students:</strong> 142 enrolled students. View the full student register through <a
+                            href="student.html">Student Management</a>.</p>
+                    <hr>
+                    <h3>Zoology — HOD: Dr. Priya Sen</h3>
+                    <p><strong>Faculty:</strong> Dr. Priya Sen, Dr. Kunal Bose, and other assigned faculty.</p>
+                    <p><strong>Students:</strong> 156 enrolled students.</p>
+                    <hr>
+                    <h3>Chemistry — HOD: Dr. Rahul Das</h3>
+                    <p><strong>Faculty:</strong> Dr. Rahul Das, Mr. Sayan Paul, and other assigned faculty.</p>
+                    <p><strong>Students:</strong> 180 enrolled students.</p>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="JS/app.js"></script>
+</body>
+
+</html>

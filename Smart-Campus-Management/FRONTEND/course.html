@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course & Subject | Smart Campus</title>
+    <link rel="stylesheet" href="CSS/admin-dashboard.css">
+    <link rel="stylesheet" href="CSS/course.css">
+</head>
+
+<body>
+    <div class="dashboard-container">
+        <aside class="sidebar">
+            <div class="sidebar-brand">
+                <h2>SMART CAMPUS</h2>
+                <p>Administration Panel</p>
+            </div>
+            <nav class="sidebar-nav"><a href="admin.html" class="nav-link">Dashboard</a><a href="faculty.html"
+                    class="nav-link">Faculty Management</a><a href="student.html" class="nav-link">Student
+                    Management</a><a href="department.html" class="nav-link">Department Management</a><a
+                    href="course.html" class="nav-link active">Course & Subject</a><a href="attendance.html"
+                    class="nav-link">Attendance</a><a href="timetable.html" class="nav-link">Timetable</a><a
+                    href="notices.html" class="nav-link">Notices</a><a href="reports.html" class="nav-link">Reports &
+                    Analytics</a><a href="profile.html" class="nav-link">Profile</a></nav>
+            <div class="sidebar-footer"><a href="settings.html" class="nav-link">Settings</a><a href="index.html"
+                    class="nav-link">Logout</a></div>
+        </aside>
+        <main class="main-content">
+            <header class="topbar">
+                <h2>Course & Subject</h2>
+                <div class="search-box"><input type="text" placeholder="Search students, faculty, courses..."></div>
+                <div class="admin-info">Administrator</div>
+            </header>
+            <section class="module-content">
+                <div class="module-heading">
+                    <div>
+                        <h1>Course & Subject Management</h1>
+                        <p>Organise programmes, classes and subjects by department.</p>
+                    </div><a class="primary-btn" href="#course-form">+ Add Course / Subject</a>
+                </div>
+                <div class="panel" id="course-form">
+                    <h2>Course / Subject Details</h2>
+                    <div class="form-grid">
+                        <div class="field"><label>Department</label><select>
+                                <option>Select department</option>
+                                <option>Botany</option>
+                                <option>Zoology</option>
+                                <option>Chemistry</option>
+                            </select></div>
+                        <div class="field"><label>Course / Programme</label><input placeholder="e.g. B.Sc. Honours">
+                        </div>
+                        <div class="field"><label>Subject Name</label><input placeholder="Enter subject"></div>
+                        <div class="field"><label>Semester / Year</label><select>
+                                <option>Select semester</option>
+                                <option>Semester 1</option>
+                                <option>Semester 2</option>
+                                <option>Semester 3</option>
+                                <option>Semester 4</option>
+                                <option>Semester 5</option>
+                                <option>Semester 6</option>
+                            </select></div>
+                        <div class="field"><label>Assigned Faculty</label><select>
+                                <option>Select faculty</option>
+                                <option>Dr. Amit Sharma</option>
+                                <option>Dr. Priya Sen</option>
+                            </select></div>
+                        <div class="field"><label>Course Code</label><input placeholder="Enter course code"></div>
+                    </div><button class="primary-btn" type="button">Save Course (Preview)</button>
+                </div>
+                <div class="panel">
+                    <h2>Course & Subject Records</h2>
+                    <p class="muted">Existing course and subject records are listed below. Edit opens the shared details
+                        form; delete requires confirmation when connected to the backend.</p>
+                    <div class="table-wrap">
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th>Course Code</th>
+                                    <th>Department</th>
+                                    <th>Course</th>
+                                    <th>Subject</th>
+                                    <th>Semester</th>
+                                    <th>Faculty</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>BOT301</td>
+                                    <td>Botany</td>
+                                    <td>B.Sc. Honours</td>
+                                    <td>Plant Physiology</td>
+                                    <td>3</td>
+                                    <td>Dr. Amit Sharma</td>
+                                    <td><a class="secondary-btn" href="#course-form">Edit</a> <button class="danger-btn"
+                                            type="button">Delete</button></td>
+                                </tr>
+                                <tr>
+                                    <td>ZOO201</td>
+                                    <td>Zoology</td>
+                                    <td>B.Sc. Honours</td>
+                                    <td>Animal Diversity</td>
+                                    <td>2</td>
+                                    <td>Dr. Priya Sen</td>
+                                    <td><a class="secondary-btn" href="#course-form">Edit</a> <button class="danger-btn"
+                                            type="button">Delete</button></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="JS/app.js"></script>
+</body>
+
+</html>

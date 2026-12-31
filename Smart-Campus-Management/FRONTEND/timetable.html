@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Timetable Management | Smart Campus</title>
+    <link rel="stylesheet" href="CSS/admin-dashboard.css">
+    <link rel="stylesheet" href="CSS/timetable.css">
+</head>
+
+<body>
+    <div class="dashboard-container">
+        <aside class="sidebar">
+            <div class="sidebar-brand">
+                <h2>SMART CAMPUS</h2>
+                <p>Administration Panel</p>
+            </div>
+            <nav class="sidebar-nav"><a href="admin.html" class="nav-link">Dashboard</a><a href="faculty.html"
+                    class="nav-link">Faculty Management</a><a href="student.html" class="nav-link">Student
+                    Management</a><a href="department.html" class="nav-link">Department Management</a><a
+                    href="course.html" class="nav-link">Course & Subject</a><a href="attendance.html"
+                    class="nav-link">Attendance</a><a href="timetable.html" class="nav-link active">Timetable</a><a
+                    href="notices.html" class="nav-link">Notices</a><a href="reports.html" class="nav-link">Reports &
+                    Analytics</a><a href="profile.html" class="nav-link">Profile</a></nav>
+            <div class="sidebar-footer"><a href="settings.html" class="nav-link">Settings</a><a href="index.html"
+                    class="nav-link">Logout</a></div>
+        </aside>
+        <main class="main-content">
+            <header class="topbar">
+                <h2>Timetable Management</h2>
+                <div class="search-box"><input type="text" placeholder="Search students, faculty, courses..."></div>
+                <div class="admin-info">Administrator</div>
+            </header>
+            <section class="module-content">
+                <div class="module-heading">
+                    <div>
+                        <h1>College Timetable</h1>
+                        <p>Upload and share one complete timetable PDF for the institution.</p>
+                    </div>
+                </div>
+                <div class="panel">
+                    <h2>Upload / Replace Timetable PDF</h2>
+                    <p class="muted">Upload one PDF containing the complete school/college timetable. A new upload
+                        replaces the previously published timetable.</p>
+                    <div class="field"><label for="timetable-pdf">Select timetable PDF</label><input id="timetable-pdf"
+                            type="file" accept="application/pdf,.pdf"></div>
+                    <p style="margin-top:18px"><button class="primary-btn" type="button">Upload Timetable PDF
+                            (Preview)</button></p>
+                </div>
+                <div class="panel">
+                    <h2>Currently Published Timetable</h2>
+                    <p><strong>College_Timetable_2026-27.pdf</strong></p>
+                    <p class="muted">PDF preview and download will be available to faculty after backend integration.
+                    </p><a class="secondary-btn" href="#">View / Download PDF (Preview)</a>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="JS/app.js"></script>
+</body>
+
+</html>

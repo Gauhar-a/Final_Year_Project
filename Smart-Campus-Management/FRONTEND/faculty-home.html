@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faculty Dashboard | Smart Campus Faculty</title>
+    <link rel="stylesheet" href="CSS/faculty.css">
+    <link rel="stylesheet" href="CSS/faculty-home.css">
+</head>
+
+<body>
+    <div class="dashboard-container faculty-shell">
+        <aside class="sidebar">
+            <div class="sidebar-brand">
+                <h2>SMART CAMPUS</h2>
+                <p>Faculty Portal</p>
+            </div>
+            <nav class="sidebar-nav"><a href="faculty-home.html" class="nav-link active">Faculty Home</a><a
+                    href="faculty-attendance.html" class="nav-link">Attendance Upload</a><a href="faculty-reports.html"
+                    class="nav-link">Report Upload</a><a href="faculty-timetable.html" class="nav-link">Timetable</a><a
+                    href="faculty-notices.html" class="nav-link">Notices</a></nav>
+            <div class="sidebar-logout"><a href="faculty-settings.html" class="nav-link">Settings</a><a
+                    href="index.html" class="nav-link">Logout</a></div>
+        </aside>
+        <main class="main-content">
+            <header class="topbar">
+                <h2>Faculty Dashboard</h2><span class="admin-label">Faculty Portal</span>
+            </header>
+            <section class="module-content">
+                <div class="module-heading">
+                    <div>
+                        <h1>Welcome, Faculty Member</h1>
+                        <p>Access your teaching tasks and campus information.</p>
+                    </div>
+                </div>
+                <div class="module-grid three"><a class="quick-card" href="faculty-attendance.html">
+                        <div class="quick-icon">📝</div>
+                        <h3>Attendance Upload</h3>
+                        <p>Submit attendance for your assigned class and subject.</p>
+                    </a><a class="quick-card" href="faculty-reports.html">
+                        <div class="quick-icon">📄</div>
+                        <h3>Report Upload</h3>
+                        <p>Enter student assessment details and marks.</p>
+                    </a><a class="quick-card" href="faculty-timetable.html">
+                        <div class="quick-icon">🗓️</div>
+                        <h3>Timetable</h3>
+                        <p>View timetables published by the Admin.</p>
+                    </a><a class="quick-card" href="faculty-notices.html">
+                        <div class="quick-icon">📢</div>
+                        <h3>Notices</h3>
+                        <p>Read official campus and department notices.</p>
+                    </a></div>
+                <div class="panel" style="margin-top:22px">
+                    <h2>Faculty Access Information</h2>
+                    <p class="muted">Use the Attendance Upload and Report Upload pages to prepare submissions.
+                        Timetables and notices are published by the Admin and are view-only here.</p>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="JS/app.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attendance Upload | Smart Campus Faculty</title>
+    <link rel="stylesheet" href="CSS/faculty.css">
+    <link rel="stylesheet" href="CSS/faculty-attendance.css">
+</head>
+
+<body>
+    <div class="dashboard-container faculty-shell">
+        <aside class="sidebar">
+            <div class="sidebar-brand">
+                <h2>SMART CAMPUS</h2>
+                <p>Faculty Portal</p>
+            </div>
+
+            <nav class="sidebar-nav">
+                <a href="faculty-home.html" class="nav-link">Faculty Home</a>
+                <a href="faculty-attendance.html" class="nav-link active">Attendance Upload</a>
+                <a href="faculty-reports.html" class="nav-link">Report Upload</a>
+                <a href="faculty-timetable.html" class="nav-link">Timetable</a>
+                <a href="faculty-notices.html" class="nav-link">Notices</a>
+            </nav>
+
+            <div class="sidebar-logout">
+                <a href="faculty-settings.html" class="nav-link">Settings</a>
+                <a href="index.html" class="nav-link">Logout</a>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <header class="topbar">
+                <h2>Attendance Upload</h2>
+                <span class="admin-label">Faculty Portal</span>
+            </header>
+
+            <section class="module-content">
+                <div class="module-heading">
+                    <div>
+                        <h1>Attendance Upload</h1>
+                        <p>Enter attendance details for a subject and assigned class.</p>
+                    </div>
+                </div>
+
+                <div class="readonly-note">
+                    Submit attendance only for the department, subject and class assigned to you.
+                    This page is a frontend form preview; submissions are not stored without a backend.
+                </div>
+
+                <div class="panel">
+                    <h2>Class Attendance Details</h2>
+
+                    <div class="form-grid">
+
+                        <div class="field">
+                            <label>Department</label>
+                            <select>
+                                <option>Select department</option>
+                                <option>Botany</option>
+                                <option>Zoology</option>
+                                <option>Chemistry</option>
+                            </select>
+                        </div>
+
+                        <div class="field">
+                            <label>Class / Semester</label>
+                            <select>
+                                <option value="">Select class</option>
+                                <option value="Semester 1">Semester 1</option>
+                                <option value="Semester 2">Semester 2</option>
+                                <option value="Semester 3">Semester 3</option>
+                                <option value="Semester 4">Semester 4</option>
+                                <option value="Semester 5">Semester 5</option>
+                                <option value="Semester 6">Semester 6</option>
+                                <option value="Semester 7">Semester 7</option>
+                                <option value="Semester 8">Semester 8</option>
+                            </select>
+                        </div>
+
+                        <div class="field">
+                            <label>Subject</label>
+                            <input placeholder="Enter subject name">
+                        </div>
+
+                        <div class="field">
+                            <label>Date</label>
+                            <input type="date">
+                        </div>
+
+                        <div class="field">
+                            <label>Academic Year</label>
+                            <select>
+                                <option>2026–27</option>
+                                <option>2025–26</option>
+                            </select>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="panel">
+                    <h2>Student Attendance</h2>
+
+                    <div class="table-wrap">
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th>Student ID</th>
+                                    <th>Student Name</th>
+                                    <th>Attendance Status</th>
+                                    <th>Remarks</th>
+                                </tr>
+                            </thead>
+
+                            <tbody>
+                                <tr>
+                                    <td>STU001</td>
+                                    <td>Student 1</td>
+                                    <td>
+                                        <select>
+                                            <option>Present</option>
+                                            <option>Absent</option>
+                                        </select>
+                                    </td>
+                                    <td>
+                                        <input class="filter-input" placeholder="Optional remark">
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td>STU002</td>
+                                    <td>Student 2</td>
+                                    <td>
+                                        <select>
+                                            <option>Present</option>
+                                            <option>Absent</option>
+                                        </select>
+                                    </td>
+                                    <td>
+                                        <input class="filter-input" placeholder="Optional remark">
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td>STU003</td>
+                                    <td>Student 3</td>
+                                    <td>
+                                        <select>
+                                            <option>Present</option>
+                                            <option>Absent</option>
+                                        </select>
+                                    </td>
+                                    <td>
+                                        <input class="filter-input" placeholder="Optional remark">
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td>STU004</td>
+                                    <td>Student 4</td>
+                                    <td>
+                                        <select>
+                                            <option>Present</option>
+                                            <option>Absent</option>
+                                        </select>
+                                    </td>
+                                    <td>
+                                        <input class="filter-input" placeholder="Optional remark">
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td>STU005</td>
+                                    <td>Student 5</td>
+                                    <td>
+                                        <select>
+                                            <option>Present</option>
+                                            <option>Absent</option>
+                                        </select>
+                                    </td>
+                                    <td>
+                                        <input class="filter-input" placeholder="Optional remark">
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <p style="margin-top:18px">
+                        <button class="primary-btn" type="button">
+                            Submit Attendance (Preview)
+                        </button>
+                    </p>
+                </div>
+
+            </section>
+        </main>
+    </div>
+
+    <script src="JS/app.js"></script>
+</body>
+
+</html>

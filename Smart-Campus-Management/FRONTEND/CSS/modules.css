@@ -1,0 +1,482 @@
+/* Additional module styles. Existing project stylesheets are preserved. */
+.module-content {
+    width: 100%;
+    padding-top: 28px
+}
+
+.module-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 18px;
+    margin-bottom: 24px
+}
+
+.module-heading h1 {
+    font-size: 26px;
+    color: #102B59;
+    margin-bottom: 7px
+}
+
+.module-heading p {
+    font-size: 14px;
+    color: #777;
+    line-height: 1.5
+}
+
+.panel {
+    background: #fff;
+    padding: 22px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, .06);
+    margin-bottom: 22px;
+    min-width: 0
+}
+
+.panel h2 {
+    font-size: 18px;
+    color: #102B59;
+    margin-bottom: 17px
+}
+
+.panel h3 {
+    font-size: 15px;
+    color: #102B59;
+    margin-bottom: 12px
+}
+
+.module-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px
+}
+
+.module-grid.three {
+    grid-template-columns: repeat(3, minmax(0, 1fr))
+}
+
+.module-grid.four {
+    grid-template-columns: repeat(4, minmax(0, 1fr))
+}
+
+.quick-card {
+    display: block;
+    background: #fff;
+    padding: 22px;
+    border-radius: 12px;
+    text-decoration: none;
+    color: #334155;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, .06);
+    border: 1px solid #edf0f5;
+    transition: .2s
+}
+
+.quick-card:hover {
+    transform: translateY(-3px);
+    border-color: #b9c9df
+}
+
+.quick-card .quick-icon {
+    font-size: 25px;
+    margin-bottom: 12px
+}
+
+.quick-card h3 {
+    font-size: 16px;
+    color: #102B59;
+    margin-bottom: 8px
+}
+
+.quick-card p {
+    font-size: 13px;
+    line-height: 1.55;
+    color: #778195
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    margin-bottom: 14px
+}
+
+.field.full {
+    grid-column: 1/-1
+}
+
+.field label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #334155
+}
+
+.field input,
+.field select,
+.field textarea,
+.filter-input {
+    width: 100%;
+    padding: 11px 12px;
+    border: 1px solid #d8dee8;
+    border-radius: 7px;
+    font: 14px Arial, sans-serif;
+    background: #fff;
+    color: #334155
+}
+
+.field textarea {
+    min-height: 95px;
+    resize: vertical
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+    outline: none;
+    border-color: #1e63b5;
+    box-shadow: 0 0 0 3px rgba(30, 99, 181, .1)
+}
+
+.primary-btn,
+.secondary-btn,
+.danger-btn {
+    display: inline-block;
+    padding: 11px 16px;
+    border: 0;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer
+}
+
+.primary-btn {
+    background: #102B59;
+    color: #fff
+}
+
+.secondary-btn {
+    background: #eaf0f8;
+    color: #102B59
+}
+
+.danger-btn {
+    background: #fff0f0;
+    color: #b42318
+}
+
+.table-wrap {
+    width: 100%;
+    overflow: auto;
+    border: 1px solid #edf0f5;
+    border-radius: 9px
+}
+
+.data-table {
+    width: 100%;
+    min-width: 720px;
+    border-collapse: collapse;
+    text-align: left
+}
+
+.data-table th {
+    position: sticky;
+    top: 0;
+    background: #102B59;
+    color: #fff;
+    font-size: 13px;
+    padding: 14px;
+    white-space: nowrap
+}
+
+.data-table td {
+    padding: 13px 14px;
+    border-bottom: 1px solid #edf0f5;
+    font-size: 13px;
+    color: #475569;
+    white-space: nowrap
+}
+
+.data-table tbody tr:hover {
+    background: #f6f8fc
+}
+
+.data-table tbody tr:last-child td {
+    border-bottom: 0
+}
+
+.muted {
+    font-size: 13px;
+    color: #7b8494;
+    line-height: 1.6
+}
+
+.tag {
+    display: inline-block;
+    padding: 5px 9px;
+    border-radius: 20px;
+    background: #edf3fb;
+    color: #234b7e;
+    font-size: 11px;
+    font-weight: 600
+}
+
+.stat-strip {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    margin-bottom: 22px
+}
+
+.mini-stat {
+    background: #fff;
+    padding: 18px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, .05)
+}
+
+.mini-stat span {
+    display: block;
+    color: #778195;
+    font-size: 12px;
+    margin-bottom: 9px
+}
+
+.mini-stat strong {
+    font-size: 25px;
+    color: #102B59
+}
+
+.chart-row {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px
+}
+
+.chart-box {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    flex-wrap: wrap
+}
+
+.pie {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    background: conic-gradient(#234b7e 0 42%, #4e8bba 42% 68%, #9db8d2 68% 86%, #d9e3ee 86% 100%);
+    flex: none
+}
+
+.legend {
+    list-style: none;
+    padding: 0
+}
+
+.legend li {
+    font-size: 13px;
+    color: #536174;
+    margin: 10px 0
+}
+
+.dot {
+    display: inline-block;
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    margin-right: 8px;
+    background: #234b7e
+}
+
+.dot.two {
+    background: #4e8bba
+}
+
+.dot.three {
+    background: #9db8d2
+}
+
+.dot.four {
+    background: #d9e3ee
+}
+
+.bar-chart {
+    height: 190px;
+    display: flex;
+    align-items: end;
+    gap: 18px;
+    padding: 15px 8px 0;
+    border-bottom: 1px solid #dfe5ed
+}
+
+.bar {
+    flex: 1;
+    background: #4e78a8;
+    border-radius: 6px 6px 0 0;
+    position: relative;
+    min-width: 20px
+}
+
+.bar span {
+    position: absolute;
+    bottom: -25px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 11px;
+    color: #778195;
+    white-space: nowrap
+}
+
+.notice-item {
+    padding: 15px 0;
+    border-bottom: 1px solid #edf0f5
+}
+
+.notice-item:last-child {
+    border-bottom: 0
+}
+
+.notice-item h3 {
+    font-size: 14px;
+    color: #102B59;
+    margin-bottom: 6px
+}
+
+.notice-item p {
+    font-size: 13px;
+    color: #687386;
+    line-height: 1.55
+}
+
+.readonly-note {
+    padding: 12px 14px;
+    background: #eef4fb;
+    border-left: 3px solid #4e78a8;
+    color: #385575;
+    font-size: 13px;
+    border-radius: 5px;
+    margin-bottom: 18px
+}
+
+.profile-grid {
+    display: grid;
+    grid-template-columns: 160px 1fr;
+    gap: 24px
+}
+
+.avatar {
+    width: 115px;
+    height: 115px;
+    border-radius: 50%;
+    background: #e7edf5;
+    color: #102B59;
+    display: grid;
+    place-items: center;
+    font-size: 34px;
+    font-weight: 700
+}
+
+.timetable td,
+.timetable th {
+    text-align: center
+}
+
+.timetable td:first-child,
+.timetable th:first-child {
+    text-align: left
+}
+
+.faculty-shell .sidebar-brand p {
+    content: 'Faculty Portal'
+}
+
+@media(max-width:1000px) {
+    .module-grid.four {
+        grid-template-columns: repeat(2, minmax(0, 1fr))
+    }
+
+    .module-grid.three {
+        grid-template-columns: repeat(2, minmax(0, 1fr))
+    }
+}
+
+@media(max-width:700px) {
+
+    .module-grid,
+    .module-grid.three,
+    .module-grid.four,
+    .chart-row,
+    .form-grid,
+    .stat-strip {
+        grid-template-columns: 1fr
+    }
+
+    .module-heading {
+        align-items: flex-start;
+        flex-direction: column
+    }
+
+    .profile-grid {
+        grid-template-columns: 1fr
+    }
+
+    .main-content {
+        padding: 18px 14px
+    }
+
+    .module-heading h1 {
+        font-size: 22px
+    }
+}
+
+/* CSS-only appearance preview on the Settings pages (no JavaScript). */
+body:has(input[name="theme"][value="dark"]:checked) {
+    background: #101b2d;
+    color: #e5edf7
+}
+
+body:has(input[name="theme"][value="dark"]:checked) .main-content {
+    background: #101b2d
+}
+
+body:has(input[name="theme"][value="dark"]:checked) .topbar,
+body:has(input[name="theme"][value="dark"]:checked) .panel,
+body:has(input[name="theme"][value="dark"]:checked) .mini-stat,
+body:has(input[name="theme"][value="dark"]:checked) .quick-card {
+    background: #1b2b43;
+    color: #e5edf7;
+    border-color: #31445f
+}
+
+body:has(input[name="theme"][value="dark"]:checked) .module-heading h1,
+body:has(input[name="theme"][value="dark"]:checked) .panel h2,
+body:has(input[name="theme"][value="dark"]:checked) .panel h3,
+body:has(input[name="theme"][value="dark"]:checked) .quick-card h3,
+body:has(input[name="theme"][value="dark"]:checked) .mini-stat strong,
+body:has(input[name="theme"][value="dark"]:checked) .topbar h2 {
+    color: #e5edf7
+}
+
+body:has(input[name="theme"][value="dark"]:checked) .muted,
+body:has(input[name="theme"][value="dark"]:checked) .quick-card p,
+body:has(input[name="theme"][value="dark"]:checked) .module-heading p {
+    color: #b8c6d9
+}
+
+
+/* Long student lists remain usable without stretching the whole page. */
+.student-list-scroll {
+    max-height: 440px;
+    overflow-y: auto;
+}
+
+.student-list-scroll thead th {
+    position: sticky;
+    top: 0;
+    z-index: 2;
+}

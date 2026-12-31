@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management | Smart Campus</title>
+    <link rel="stylesheet" href="CSS/admin-dashboard.css">
+    <link rel="stylesheet" href="CSS/student.css">
+</head>
+
+<body>
+    <div class="dashboard-container">
+        <aside class="sidebar">
+            <div class="sidebar-brand">
+                <h2>SMART CAMPUS</h2>
+                <p>Administration Panel</p>
+            </div>
+            <nav class="sidebar-nav"><a href="admin.html" class="nav-link">Dashboard</a><a href="faculty.html"
+                    class="nav-link">Faculty Management</a><a href="student.html" class="nav-link active">Student
+                    Management</a><a href="department.html" class="nav-link">Department Management</a><a
+                    href="course.html" class="nav-link">Course & Subject</a><a href="attendance.html"
+                    class="nav-link">Attendance</a><a href="timetable.html" class="nav-link">Timetable</a><a
+                    href="notices.html" class="nav-link">Notices</a><a href="reports.html" class="nav-link">Reports &
+                    Analytics</a><a href="profile.html" class="nav-link">Profile</a></nav>
+            <div class="sidebar-footer"><a href="settings.html" class="nav-link">Settings</a><a href="index.html"
+                    class="nav-link">Logout</a></div>
+        </aside>
+        <main class="main-content">
+            <header class="topbar">
+                <h2>Student Management</h2>
+                <div class="search-box"><input type="text" placeholder="Search students, faculty, courses..."></div>
+                <div class="admin-info">Administrator</div>
+            </header>
+            <section class="module-content">
+                <div class="module-heading">
+                    <div>
+                        <h1>Student Management</h1>
+                        <p>Maintain student profiles, academic details and department assignments.</p>
+                    </div><a class="primary-btn" href="#student-form">+ Add Student</a>
+                </div>
+                <div class="stat-strip">
+                    <div class="mini-stat"><span>Total Students</span><strong>1,248</strong></div>
+                    <div class="mini-stat"><span>Departments</span><strong>8</strong></div>
+                    <div class="mini-stat"><span>Academic Year</span><strong>2026–27</strong></div>
+                </div>
+                <div class="panel" id="student-form">
+                    <h2>Student Details</h2>
+                    <div class="form-grid">
+                        <div class="field"><label>Student ID</label><input placeholder="e.g. STU001"></div>
+                        <div class="field"><label>Full Name</label><input placeholder="Enter student name"></div>
+                        <div class="field"><label>Department</label><select>
+                                <option>Select department</option>
+                                <option>Botany</option>
+                                <option>Zoology</option>
+                                <option>Chemistry</option>
+                                <option>Computer Science</option>
+                            </select></div>
+                        <div class="field"><label>Academic Year</label><select>
+                                <option value="">Select academic year</option>
+                                <option>2027–28</option>
+                                <option>2026–27</option>
+                                <option>2025–26</option>
+                                <option>2024–25</option>
+                                <option>2023–24</option>
+                            </select></div>
+                        <div class="field"><label>Class / Semester</label><input placeholder="e.g. Semester 3"></div>
+                        <div class="field"><label>Email</label><input type="email" placeholder="student@campus.edu">
+                        </div>
+                    </div><button class="primary-btn" type="button">Save Student (Frontend Preview)</button>
+                </div>
+                <div class="panel">
+                    <h2>Student Records</h2>
+                    <p class="muted">Each record shows its academic year. Use Edit to load a student into the details
+                        form; deletion will require confirmation when backend actions are connected.</p>
+                    <div class="table-wrap">
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th>Student ID</th>
+                                    <th>Name</th>
+                                    <th>Department</th>
+                                    <th>Year</th>
+                                    <th>Class</th>
+                                    <th>Email</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>STU001</td>
+                                    <td>Sample Student</td>
+                                    <td>Botany</td>
+                                    <td>2026–27</td>
+                                    <td>Semester 1</td>
+                                    <td>student@campus.edu</td>
+                                    <td><a class="secondary-btn" href="#student-form">Edit</a> <button
+                                            class="danger-btn" type="button">Delete</button></td>
+                                </tr>
+                                <tr>
+                                    <td>STU002</td>
+                                    <td>Sample Student</td>
+                                    <td>Zoology</td>
+                                    <td>2026–27</td>
+                                    <td>Semester 3</td>
+                                    <td>student2@campus.edu</td>
+                                    <td><a class="secondary-btn" href="#student-form">Edit</a> <button
+                                            class="danger-btn" type="button">Delete</button></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="JS/app.js"></script>
+</body>
+
+</html>
